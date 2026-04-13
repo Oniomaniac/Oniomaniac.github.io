@@ -1,0 +1,9 @@
+<Solution>
+  <Folder Name="/Solution Items/">
+    <File Path="Origins.html" />
+    <File Path="StyleSheet.css" />
+    <Project Path="Origins/Origins.pyproj" Type="888888a0-9f3d-457c-b088-3a5042f75d52" Id="9e32e020-e9ea-4370-86c8-5990d07124e1">
+      <Build Project="false" />
+    </Project>
+  </Folder>
+</Solution>

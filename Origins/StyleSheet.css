@@ -1,0 +1,37 @@
+﻿body {
+    background-color: #000000;
+    color: #ffffff;
+    font-family: 'Courier New';
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    height: 100vh;
+    margin: 0;
+}
+
+.login-container {
+    text-align: center;
+}
+
+input {
+    padding: 10px;
+    margin-top: 10px;
+    border-radius: 4px;
+    border: 1px solid #444;
+    background: #222;
+    color: white;
+}
+
+button {
+    padding: 10px 20px;
+    margin-top: 10px;
+    cursor: pointer;
+    background-color: #444;
+    color: white;
+    border: none;
+    border-radius: 4px;
+}
+
+    button:hover {
+        background-color: #666;
+    }
